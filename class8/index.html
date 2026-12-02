@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>step 8: medium html5 Interactive Elements</title>
+</head>
+<body>
+    <header>
+        <h1>modern html5 <i>Interactive </i>Elements</h1>
+    </header>
+    <main>
+        <!-- 1 native popver (zero js) -->
+        <section><h2>1 native html  5  popver </h2>
+        <button popovertarget="info-box">Toggle Quick info  </button>
+            <div id="info-box"it  popover>
+                <p>this is Native HTML5  popover-it open
+                    s and closes without javascript </p>
+                    <button popovertarget="info-box" popovertargetaction="hide">Close</button>
+            </div>
+      </section>
+      <!-- 2 . progress & Meter  -->
+       <section>
+        <h2> 2.Progress and Meter</h2>
+        <p><label for="course-prog">HTML Phase Progress(8 of 13 ):</label><br>
+        <progress id="course-prog" value="8" max="13">61%</progress></p>
+        <p><label for="disk-usage">storage Usage:</label><br>
+        <meter value="0.75" id="disk-usage" min="0" max="1" low="0.3" hight="0.7" optimum="0.2">75%
+            
+        </meter></p>
+       </section>
+       <!-- section 3 . output & smart input Attributes -->
+        <section>
+            <h2>output and smart input</h2>
+            <form>
+                <p><label for="skill-level">Confidence level(1-10):</label><br>
+                <input type=" search " id="search-box"autocomplete="off" inputmode="search" spellcheck="true" ></p>
+            </form>
+        </section>
+        <!-- 4 . native Diolog Tag -->
+         <section>
+            <h2>Native Diolog Box</h2>
+            <Diolog open>
+                <p><strong>Notice:</strong>the<code>& it; diolog & gt; </code>element is used for native model
+                and popup boxs.</p>
+            </Diolog>
+         </section>
+    </main>
+    <footer><p>HTML phase_step 8</p></footer>
+</body>
+</html>
