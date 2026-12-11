@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>step 10: Time,progress,DataList,& Dialog</title>
+</head>
+<body>
+    <header>
+        <h1>step 10 : Modern Utility & Interactive HTML5 Tags</h1>
+    </header>
+    <main>
+        <!-- 1. Date & Time Format YYYY-MM (<time>) -->
+            <section><h2>1. Date & Schedule</h2>
+            <p>practice session logged on <time datetime="12-11-2026">
+                December 11,2026</time></p></section><br>
+                <!-- 2.Task completeion (<progress>) -->
+                    <section>
+                        <h2>2.Task completeion </h2>
+                        <p>HTML5 phase progress : <progress value="10" max="10">100%</progress>
+                        <span>100%</span></p>
+                    </section><br>
+                    <!-- 3 . Smart suggestions (<datalist>)-->
+                        <section>
+                            <h2> Quick Topic Selecter </h2>
+                            <label for="topic-input">choose or type a topic :</label>
+                            <input type="text" list="html-topics"
+                             id="topic-input" name="topic-input"
+                              placeholder="start typing....">
+                              <datalist id="html-topics">
+                                <option value="Semantic tags"></option>
+                                <option value="Forms & Inputs"></option>
+                                <option value="git & github pags"></option>
+                                <option value="Css layout"></option>
+                              </datalist>
+                        </section>
+                        <!-- 4 Native Model / popup (<dialog>) -->
+
+    <section>
+        <h2>Native Dialog Box</h2>
+        <button type="button" id="open-dialog">Open Native</button>
+
+        <dialog id="step-dialog">
+            <p>step 10 is ready : all modern html5 practices steps are in place .</p>
+            <button id="close-dialog" type="button">Close</button>
+        </dialog>
+                   
+           </section>
+    </main>
+    <footer><p>HTML phase - step 10</p>
+    </footer>
+    <script> 
+        const dialog=document.getElementById("step-dialog");
+        const openbtn=document.getElementById("open-dialog");
+        const closebtn=document.getElementById("close-dialog");
+        openbtn.addEventListener("click", ()=>
+        dialog.showModal()
+        );
+           
+
+         closebtn.addEventListener("click", ()=>
+        dialog.close()
+        );
+    </script>
+</body>
+</html>
