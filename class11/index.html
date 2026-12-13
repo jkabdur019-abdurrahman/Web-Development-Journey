@@ -1,0 +1,110 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> step 11: Advanced Form & Validation</title>
+</head>
+<body>
+  <header>
+    <h1>Advanced Form & Validation.</h1>
+  </header>
+
+  <main>
+    <form action="#" method="post">
+
+      <!-- 1. grouped contact & profile fields (<fieldset>,<legend>,modern inputs & validation) -->
+      <fieldset>
+        <legend>1. Learner profile & contact</legend>
+
+        <p>
+          <label for="full-name">Full Name *:</label> <br>
+          <input type="text" id="full-name" name="full-name"
+          minlength="3" maxlength="50"
+          placeholder="Enter your name" required>
+        </p>
+
+        <p>
+          <label for="email">Email *:</label><br>
+          <input type="email" id="email" name="email"
+          placeholder="name@abcd.com"
+          autocomplete="email" required>
+        </p>
+
+        <p>
+          <label for="phone">Phone</label>(optional): <br>
+          <input type="tel" id="phone" name="phone"
+          placeholder="+92 300 8976431">
+        </p>
+
+        <p>
+          <label for="portfolio-url">Portfolio / Github URL:</label> <br>
+          <input type="url" id="portfolio-url" name="portfolio-url"
+          placeholder="https://example.com">
+        </p>
+
+        <p>
+          <label for="start-date">Start Date:</label> <br>
+          <input type="date" id="start-date" name="start-date">
+        </p>
+      </fieldset>
+
+      <br>
+
+      <!-- 2. Grouped Track selection (<optgroup>,& Live <output>) -->
+      <fieldset>
+        <legend>2. Grouped Track selection & Confidence Level</legend>
+
+        <p>
+          <label for="track">Select Track:</label> <br>
+          <select name="track" id="track">
+            <optgroup label="Frontend">
+              <option value="html5">Modern HTML5</option>
+              <option value="css3">Modern CSS (Flexbox & Grid)</option>
+              <option value="js">JavaScript Basics</option>
+            </optgroup>
+
+            <optgroup label="Tools & Skills">
+              <option value="git">Git & GitHub</option>
+              <option value="a11y">Web Accessibility</option>
+            </optgroup>
+          </select>
+        </p>
+
+        <p>
+          <label for="skill-level">Confidence Level:</label> <br>
+          <input type="range" id="skill-level" name="skill-level"
+          min="0" max="100" step="10" value="70"
+          oninput="levelOutput.value = this.value + '%'">
+
+          <output id="levelOutput" for="skill-level">70%</output>
+        </p>
+
+        <p>
+          <label for="accent-color">Favorite theme Accent:</label><br>
+          <input type="color" id="accent-color"
+          name="accent-color" value="#d4af37">
+        </p>
+
+        <p>
+          <label for="notes-file">Attach Notes Files:</label><br>
+          <input type="file" name="notes-file" id="notes-file">
+        </p>
+      </fieldset>
+
+      <br>
+
+      <button type="submit">Submit</button>
+      <button type="reset">Reset</button>
+
+    </form>
+  </main>
+
+  <footer>
+    <p>HTML Phase-step 11.</p>
+  </footer>
+
+</body>
+</html>
+```
