@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> step 13 :Accessibility , ARIA,& Keyboard Navigation</title>
+</head>
+<body>
+    <!-- skip Link : keyborad users can jump straight to main content . -->
+     <a href="#main-content">Skip to main content</a>
+     <header>
+        <h1> step 13 : Accessibility , ARIA,& Keyboard Navigation</h1>
+        <p>building pages that work smoothly with keyborads,screen,readers,and assistive tools.</p>
+        <nav aria-label="primary Navigation">
+            <ul>
+                <li><a href="#Landmarks-and-aria">Landmarks-and-aria</a></li>
+                <li><a href="#Live-status">Live-status</a></li>
+                <li><a href="#accessible-controls">accessible-controls</a></li>
+            </ul>
+        </nav>
+     </header>
+     <main id="main-content" tabindex="-1">
+
+        <!-- 2/ ARIA Labelling & Decorative vs Meaningfull Icons -->
+        <section id="Landmarks-and-aria" aria-labelledby="aria-heading">
+            <h2 id="aria-heading">1. ARIA Labels & Decorative Elements</h2>
+            <p><span aria-hidden="true">*</span><code>aria-hidden="true"</code>
+                hides puerly visual or Decorative symbols
+            from screen readers so they are not read out noisly</p>
+            <p>
+                use <code>aria-label</code> when an Element has no visible text 
+                label of its own, such as a compact action button .
+            </p>
+        </section>
+        <hr>
+        <!-- 3. ARIA Live Region for dynamic updates -->
+         <section id="Live-status" aria-labelledby="live-heading">
+            <h2 id="live-heading">2. Live Announcements (<code>aria-live</code>)</h2>
+            <p id="status-messege" role="status" aria-live="polite">status: No action triggered yet.</p>
+            <button type="button" aria-controls="status-massege" onclick="document.getElementById('status-massege').textContent
+            ='status: Accessibility check note updated.'">update status</button>
+         </section>
+         <hr>
+         <!-- 4. keyboard-Accessible controls & custom Data Attributes -->
+          <section id="accessible-controls" aria-labelledby="controls-heading">
+            <h2 id="controls-heading">3. Native Button ,  <code>tabinedex</code> &amp; <code>Data-*</code></h2>
+
+
+
+            <p>Native <code>&1t; button&gt;</code>
+                elements aoutomatically support <code>space</code> keys and appear in natural tab order.</p>
+                <button type="button" data-step="13"
+                 data-topic="accessibility" aria-expanded="false"
+                  aria-controls="extra-tip" onclick="const tip=document.getElementById('extra-tip'); const open=tip.hidden
+                  ; tip.hidden=!open;this.setAttribute('aria-expanded',String(open));">Toggle keyboard Tip </button>
+
+                  <div id="extra-tip" hidden>
+                    <p><strong>Tip:</strong> Avoid positive <code>tabindex="1"</code> values beacuse they 
+                    disrupt natural keyboard tab orderd . use <code>tabindex="0"</code> only when needed or <code>
+                        tabindex="-1"
+                    </code> for programatic focus targets.</p>
+                  </div>
+          </section>
+     </main>
+    <footer>
+        <p><b>HTML phase-step 13</b></p>
+    </footer>
+</body>
+</html>
