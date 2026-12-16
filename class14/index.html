@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <!-- SEO & Open Graph -->
+  <title>HTML5 Learning Hub — Final Capstone</title>
+  <meta
+    name="description"
+    content="Final HTML5 capstone project bringing together semantic structure, forms, SEO metadata, SVG, iframe, accessibility, and ARIA."
+  >
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="HTML5 Learning Hub — Final Capstone">
+  <meta
+    property="og:description"
+    content="Structured HTML5 capstone showcasing clean markup, forms, and accessibility."
+  >
+</head>
+<body>
+
+  <a href="#main-content">Skip to main content</a>
+
+  <header>
+    <h1>HTML5 Learning Hub Capstone</h1>
+    <p>A structured HTML5 showcase built with semantic markup, validation, and accessibility.</p>
+
+    <nav aria-label="Capstone navigation">
+      <ul>
+        <li><a href="#overview">Overview</a></li>
+        <li><a href="#preview">Preview</a></li>
+        <li><a href="#feedback">Feedback Form</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="main-content" tabindex="-1">
+
+    <!-- Overview & ARIA Toggle -->
+    <section id="overview" aria-labelledby="overview-heading">
+      <h2 id="overview-heading">
+        <svg width="20" height="20" viewBox="0 0 24 24" role="img" aria-label="Check badge">
+          <circle cx="12" cy="12" r="10" fill="#1f6feb"></circle>
+          <polyline
+            points="7,12.5 10.5,16 17,9"
+            fill="none"
+            stroke="#ffffff"
+            stroke-width="2.2"
+          ></polyline>
+        </svg>
+        Journey Summary
+      </h2>
+
+      <article>
+        <h3>Core HTML5 Pillars</h3>
+        <p>
+          Semantic layout, native form validation, SEO/Open Graph tags, vector graphics, and keyboard/screen-reader support.
+        </p>
+      </article>
+
+      <button
+        type="button"
+        data-capstone-step="14"
+        aria-expanded="false"
+        aria-controls="capstone-note"
+        onclick="const n = document.getElementById('capstone-note'); const open = n.hidden; n.hidden = !open; this.setAttribute('aria-expanded', String(open));"
+      >
+        Show Readiness Note
+      </button>
+
+      <p id="capstone-note" hidden>
+        HTML5 foundation is ready for CSS styling, JavaScript interactivity, and full-stack integration.
+      </p>
+    </section>
+
+    <hr>
+
+    <!-- Embedded Preview -->
+    <section id="preview" aria-labelledby="preview-heading">
+      <h2 id="preview-heading">Live Hub Embed</h2>
+      <iframe
+        title="GitHub Pages HTML5 Hub"
+        src="https://jkabdur019-abdurrahman.github.io/Web-Development-Journey/"
+        width="100%"
+        height="280"
+        loading="lazy"
+        sandbox="allow-scripts allow-same-origin"
+      >
+        <p>
+          Unable to display frame.
+          <a href="https://jkabdur019-abdurrahman.github.io/Web-Development-Journey/">Visit the live page</a>.
+        </p>
+      </iframe>
+    </section>
+
+    <hr>
+
+    <!-- Accessible Form + Live Feedback -->
+    <section id="feedback" aria-labelledby="feedback-heading">
+      <h2 id="feedback-heading">Quick Reviewer Note</h2>
+
+      <form
+        onsubmit="event.preventDefault(); document.getElementById('form-status').textContent = 'Thank you—your note has been recorded for this demo.';"
+      >
+        <div>
+          <label for="visitor-name">Your Name</label><br>
+          <input id="visitor-name" name="visitorName" type="text" required minlength="2">
+        </div>
+        <br>
+        <div>
+          <label for="visitor-email">Email</label><br>
+          <input id="visitor-email" name="visitorEmail" type="email" required>
+        </div>
+        <br>
+        <div>
+          <label for="visitor-note">Comment</label><br>
+          <textarea id="visitor-note" name="visitorNote" rows="3" required></textarea>
+        </div>
+        <br>
+        <button type="submit">Submit Note</button>
+      </form>
+
+      <p id="form-status" role="status" aria-live="polite"></p>
+    </section>
+
+  </main>
+
+  <footer>
+    <p>HTML5 Phase Completed — Step 14 Capstone</p>
+  </footer>
+
+</body>
+</html>
